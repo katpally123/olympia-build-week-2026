@@ -1,0 +1,18 @@
+# Secrets and environment configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+*.key
+service-account*.json
+credentials*.json
+
+# Local files
+.DS_Store
+Thumbs.db
+node_modules/
+.next/
+dist/
+build/
+coverage/
